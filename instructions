@@ -3,7 +3,11 @@ merge maint-pu
 
 merge hgm/xboard/fix-deferrals
 merge hgm/xboard/fix-time-increment
+
 merge hgm/xboard/fix-sudden-death
+ This is the xboard-specific part of the original patch, the generic
+ part was previously applied to "maint".
+
 merge hgm/xboard/options
 merge hgm/xboard/usermove
 merge hgm/xboard/memory
