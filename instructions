@@ -1,1 +1,5 @@
 base maint
+merge hgm/minishogi-fixes
+merge hgm/fix-time-forfeit
+merge hgm/xboard/fix-sudden-death
+
