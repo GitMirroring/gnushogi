@@ -2,7 +2,8 @@ base master
 merge maint-pu
 merge hgm/xboard/fix-deferrals
 merge hgm/xboard/fix-time-increment
-. merge hgm/xboard/fix-sudden-death
+merge hgm/xboard/fix-sudden-death
+
 . merge hgm/xboard/options
 . merge hgm/xboard/usermove
 . merge hgm/xboard/memory
