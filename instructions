@@ -1,6 +1,4 @@
 base maint
-merge yd/fix-parallel-build
-merge hgm/minishogi-fixes
 merge hgm/fix-time-forfeit
 merge hgm/fix-sudden-death
  This is the part of HGM's original fix that impacts the 1.4 branch.
