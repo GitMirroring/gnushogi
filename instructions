@@ -7,6 +7,8 @@ merge hgm/xboard/options
 merge hgm/xboard/usermove
 merge hgm/xboard/memory
 merge hgm/xboard/setboard
+
+merge hgm/refactor/timecontrol
 merge hgm/analysis
 merge hgm/refactor/inputcommand
 
