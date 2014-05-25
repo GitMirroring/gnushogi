@@ -15,4 +15,5 @@ merge hgm/xboard/setboard
 merge hgm/refactor/timecontrol
 merge hgm/analysis
 merge hgm/refactor/inputcommand
+fixup 86ed9ed
 
