@@ -37,6 +37,7 @@ int	InBackground = false;
                                                               
 #include <ctype.h>
 #include <signal.h>
+#include <errno.h>
 #if defined THINK_C
 #include <time.h>
 #define BOOKTEST
@@ -1965,7 +1966,6 @@ ElapsedTime (ElapsedTime_mode iop)
   long current_time; 
 #if !defined MSDOS
   int nchar;
-  extern int errno;
   int i;
 #ifdef FIONREAD
   if (i = ioctl ((int) 0, FIONREAD, &nchar))
@@ -2047,7 +2047,6 @@ ElapsedTime (ElapsedTime_mode iop)
   long current_time;
 #if !defined MSDOS
   int nchar;
-  extern int errno;
   int i;
 #ifdef FIONREAD
   if (i = ioctl ((int) 0, FIONREAD, &nchar))

@@ -443,14 +443,14 @@ distribution:
 #	done
 
 install:
-	-cp gnushogi $(BINDIR)/gnushogi
-	-cp gnushogix $(BINDIR)/gnushogix
-	-cp gnushogir $(BINDIR)/gnushogir
-	-cp ./gnushogi.bbk $(LIBDIR)/gnushogi.bbk
+	install -D -m755 gnushogi $(BINDIR)/gnushogi
+	install -D -m755 gnushogix $(BINDIR)/gnushogix
+	install -D -m755 gnushogir $(BINDIR)/gnushogir
+	install -D -m755 ./gnushogi.bbk $(LIBDIR)/gnushogi.bbk
 
 clean:
-	-rm -f gnushogix gnushogi gnushogir Dgnushogir sizetest pat2inc
-	-echo $(DISTDIR)/gnushogi-$(VERS)
-	-rm -f $(DISTDIR)/gnushogi-$(VERS)/src/gnushogi.bbk
-	-find $(DISTDIR)/gnushogi-$(VERS) \( -name '*.o' -o -name '*~' -o -name 'CL*' -o -name 'PATCH*' -o -name '#*#' -o -name '%*%' -o -name '*orig' -o -name 'CL*' -o -name '*prt' -o -name '*bak' -o -name '*BAK' \) -exec rm -f {} \;
+	rm -f gnushogix gnushogi gnushogir Dgnushogir sizetest pat2inc
+	echo $(DISTDIR)/gnushogi-$(VERS)
+	rm -f $(DISTDIR)/gnushogi-$(VERS)/src/gnushogi.bbk
+	find $(DISTDIR)/gnushogi-$(VERS) \( -name '*.o' -o -name '*~' -o -name 'CL*' -o -name 'PATCH*' -o -name '#*#' -o -name '%*%' -o -name '*orig' -o -name 'CL*' -o -name '*prt' -o -name '*bak' -o -name '*BAK' \) -delete
 
