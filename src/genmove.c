@@ -40,7 +40,7 @@ static short sqking, sqxking;
 static short InCheck = false, GenerateAllMoves = false;     
 static short check_determined = false;
 
-static short INCscore = 0;
+/*static short INCscore = 0;*/ /* FIXME or should it be a separate var ? */
 
 short deepsearchcut = true;
 short tas = false, taxs = false, ssa = false;
