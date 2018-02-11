@@ -96,7 +96,7 @@ CC=	gcc -W -fsigned-char $(OPT) $(GENOPT)
 #CFLAGS= -O2 -funroll-loops -traditional-cpp -DNO_STRING_INCLUDE -DNOFIONREAD # gnu cc  2.00 (hawk)
 #CFLAGS= -O2 -funroll-loops -DSEVENBIT # djgpp
 #CFLAGS= -g -funroll-loops # gnu cc 2.00 on SunOS with debug
-CFLAGS= -O2 -funroll-loops # gnu cc 2.00 on SunOS
+CFLAGS= -m32 -O2 -funroll-loops # gnu cc 2.00 on SunOS
 
 # flags for DJGPP package
 #COFF2EXE= coff2exe $(GNUSHOGI)
